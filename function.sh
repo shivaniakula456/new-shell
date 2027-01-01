@@ -1,16 +1,18 @@
 
 #!/bin/bash
 
-check_service() {
-    SERVICE="nginx"
+start_nginx() {
+    echo "Starting Nginx..."
 
-    if systemctl is-active --quiet "$SERVICE"
+    sudo systemctl start nginx
+
+    if systemctl is-active --quiet nginx
     then
-        echo "$SERVICE is running"
+        echo "Nginx started successfully"
     else
-        echo "$SERVICE is not running"
+        echo "Nginx failed to start"
     fi
 }
 
-# Calling the function
-check_service
+start_nginx
+

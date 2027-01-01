@@ -1,6 +1,6 @@
 #!/bin/bash
 
-TIMESTAMP=$(Date)
+TIMESTAMP=$(date)
 
 echo "script executed at: $TIMESTAMP"
 
